@@ -10,3 +10,5 @@ After that you'll notice that 3 tests are failing.  In [weather.py](https://gith
 will see get_current_temperature, get_current_windspeed, and  get_hourly_temperature are not implemented.  Your task is to impement these methods in a way that lets the tests pass.  Looking at get_alerts should give you an idea of how to complete the tasks.  You can look at the data coming from the API in [onecall.json](https://github.com/devights/wxr_tutorial/blob/master/onecall.json)
 
 Once that's done you can commit and push your **tested and working** solution with `git commit -am 'completing tasks'` and pushed with `git push --set-upstream origin mybranch`
+
+Documentation for the weather API can be found [here](https://openweathermap.org/api/one-call-api)
